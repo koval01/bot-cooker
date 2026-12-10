@@ -1,5 +1,5 @@
 # ---- build stage ----
-FROM rust:1.99-slim-trixie AS build
+FROM rust:1.100-slim-trixie AS build
 WORKDIR /app
 
 # Cache dependencies first.
